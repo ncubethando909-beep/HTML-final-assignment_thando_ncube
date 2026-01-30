@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home | Thando's Daily Grind</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <nav>
+            <div class="logo">Thando's Daily Grind</div>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="menu.html">Menu</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="location.html">Location</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <div id="status-badge" class="badge">Loading status...</div>
+            
+            <h1>Brewed With Love, Served With Soul.</h1>
+            <p>Barcelona's authentic South African coffee experience in El Raval.</p>
+            
+            <div class="hero-btns">
+                <a href="menu.html" class="btn">View Menu</a>
+                <a href="location.html" class="btn secondary">Find Us</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="interactive-tool" style="padding: 60px 10%; background: #f4ece6; text-align: center; border-top: 2px solid #6f4e37;">
+        <h2 style="color: #2c1e1a;">Thando's Rewards Calculator</h2>
+        <p style="font-size: 1.1rem; margin-bottom: 25px;">How many coffees do you drink a week? See how many free Cinnamon Squares you've earned!</p>
+        
+        <div style="max-width: 400px; margin: 0 auto; display: flex; flex-direction: column; gap: 15px;">
+            <input type="number" id="coffeeInput" placeholder="Enter number of coffees" 
+                   style="padding: 15px; border-radius: 8px; border: 1px solid #6f4e37; font-size: 1rem;">
+            
+            <button onclick="calculateRewards()" class="btn" style="cursor: pointer;">Calculate My Rewards</button>
+        </div>
+        
+        <div id="rewardResult" style="margin-top: 30px; font-weight: bold; color: #6f4e37; font-size: 1.3rem; min-height: 40px;"></div>
+    </section>
+
+    <footer style="background: #2c1e1a; color: white; text-align: center; padding: 30px;">
+        <p>© 2026 Thando's Daily Grind | Calle de Ferlandina 87, Barcelona</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
+   
